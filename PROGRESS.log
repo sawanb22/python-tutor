@@ -8,3 +8,4 @@ Session 01 | Planning | Original 18 coding lessons expanded to include Infosys c
 2026-12-19 | 1.20–1.26 | Correctly traced combined break and continue after feedback. Corrected while bounds and added missing increment with a hint. Explained termination and predicted square outputs 16 and 36 independently. Next return values.
 2026-12-19 | 1.27–1.29 | Clarified return vs print after feedback. Independently described is_even with modulo and if/else. All five targeted tests passed. Next simplify Boolean return.
 2026-12-19 | 1.30 | Explained direct Boolean return in is_even. Same five tests passed. Next count_positive.
+2026-12-19 | 1.31 | Lesson 01 passed. Correct loop, positive check and return placement. Confirmed zero initialization after prompt. Five count_positive tests passed. Next linear scan question and string indexing.

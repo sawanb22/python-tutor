@@ -6,6 +6,6 @@ The Infosys Senior Associate Python Consultant interview is upcoming. Date, job 
 
 ## Resume here
 
-Lesson 01 remains open. Mini lessons through 1.30 covered loops, conditions, functions and parameters. Accept spoken answers and restore obvious indentation or transcription errors. Keep each reply to one concept and one question.
+Lesson 01 passed. Accept spoken answers and restore obvious indentation or transcription errors. Keep each reply to one concept and one question.
 
-Next prompt — Ask how to count strictly positive integers in count_positive(numbers) using a loop and counter. Accept verbal answers.
+Next prompt — How many checks does count_positive make for 10 items versus 20? Then begin Lesson 02 on string indexing.

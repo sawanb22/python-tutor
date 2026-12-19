@@ -4,7 +4,7 @@ This is a study plan based on the learner's goals. Confirm the current exam syll
 
 ## First milestone · HackerRank Python (Basic)
 
-- [ ] 01 Functions, loops and conditions — count positives
+- [x] 01 Functions, loops and conditions — count positives
 - [ ] 02 Strings, indexing and slicing — normalize a palindrome
 - [ ] 03 Numbers, division, conversion and input/output — format a bill
 - [ ] 04 Lists, tuples, mutation and copying — move zeros
