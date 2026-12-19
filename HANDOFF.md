@@ -6,6 +6,6 @@ The Infosys Senior Associate Python Consultant interview is upcoming. Date, job 
 
 ## Resume here
 
-Lesson 01 remains open. Mini lessons through 1.29 covered loops, conditions, functions and parameters. Accept spoken answers and restore obvious indentation or transcription errors. Keep each reply to one concept and one question.
+Lesson 01 remains open. Mini lessons through 1.30 covered loops, conditions, functions and parameters. Accept spoken answers and restore obvious indentation or transcription errors. Keep each reply to one concept and one question.
 
-Next prompt — Ask how to return the comparison directly in is_even. Then work toward count_positive.
+Next prompt — Ask how to count strictly positive integers in count_positive(numbers) using a loop and counter. Accept verbal answers.
