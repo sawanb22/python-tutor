@@ -10,6 +10,6 @@ The Infosys Senior Associate Python Consultant interview is upcoming. Date, job 
 
 The learner wants concepts and worked examples before each exercise, with DSA integrated throughout. Lesson 01 now includes a traced passing-score counter. Await the first attempt.
 
-Next prompt — 1.14 predict range(8, 2, -2). The learner corrected both range boundaries. Continue toward count_positive.
+Next prompt — What would print if total += i became total += 1 in lessons/sum_multiples_01_19.py? Accept spoken code and normalize obvious transcription repeats. Continue toward count_positive.
 
 Review lessons/lesson_01.py and tests/test_01.py. All five tests fail on the untouched pass stub. After success ask why zero is excluded and what happens to runtime if the input doubles. Then move to 02.

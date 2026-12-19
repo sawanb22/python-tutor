@@ -4,3 +4,4 @@ Session 01 | Planning | Original 18 coding lessons expanded to include Infosys c
 2026-12-19 | 01 | Added concept-first teaching and integrated DSA milestones. Traced a passing-score counter. No learner submission yet. Await count_positive.
 2026-12-19 | 1.1–1.4 | Correct counter (3), updates (24), division (3, 2). Comparisons 2/3 then 3/3 after explaining equality. Next 1.5 if/else. Coding exercise pending.
 2026-12-19 | 1.5–1.13 | Correct conditional and Boolean predictions. Corrected negative comparison with guidance. Correct loop and basic range. Initially included stop then omitted start. Correct retry for range(3,18,3). Next negative steps.
+2026-12-19 | 1.14–1.19 | Negative steps, counting and summing correct. Revisited odd vs even after confusion over !=. Correct remainder comparisons on retry. Guided inclusive range and divisibility hint. Spoken multiples-of-three solution ran and printed 45. Next compare counting with summing.
