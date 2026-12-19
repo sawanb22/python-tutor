@@ -6,10 +6,6 @@ The Infosys Senior Associate Python Consultant interview is upcoming. Date, job 
 
 ## Resume here
 
-0 lessons passed. Lesson 01 is open. A refresher showed a loop printing even numbers from [2, 5, 8, 11] using modulo. We covered for, if, % and return. The learner paused for repository setup before submitting any code. No hints, graded attempts or demonstrated weaknesses yet.
+Lesson 01 remains open. Mini lessons through 1.26 covered loops, conditions, functions and parameters. Accept spoken answers and restore obvious indentation or transcription errors. Keep each reply to one concept and one question.
 
-The learner wants concepts and worked examples before each exercise, with DSA integrated throughout. Lesson 01 now includes a traced passing-score counter. Await the first attempt.
-
-Next prompt — What would print if total += i became total += 1 in lessons/sum_multiples_01_19.py? Accept spoken code and normalize obvious transcription repeats. Continue toward count_positive.
-
-Review lessons/lesson_01.py and tests/test_01.py. All five tests fail on the untouched pass stub. After success ask why zero is excluded and what happens to runtime if the input doubles. Then move to 02.
+Next prompt — 1.27. With square(num) returning num * num, what does print(square(4) + 1) display? Then work toward the first count_positive submission in lessons/lesson_01.py and grade with tests/test_01.py.
