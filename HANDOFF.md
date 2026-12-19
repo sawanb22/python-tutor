@@ -6,6 +6,6 @@ The Infosys Senior Associate Python Consultant interview is upcoming. Date, job 
 
 ## Resume here
 
-Lesson 01 passed. Accept spoken answers and restore obvious indentation or transcription errors. Keep each reply to one concept and one question.
+Lessons 01 and 02 passed. Prioritize common interview tasks and skip obscure methods. Accept spoken answers and restore obvious indentation or transcription errors. Keep each reply to one concept and one question.
 
-Next prompt — How many checks does count_positive make for 10 items versus 20? Then begin Lesson 02 on string indexing.
+Next prompt — A bill of 100 is split among 3 people. What does print(f"{100 / 3:.2f}") display? First show how .2f formats 7.5 as 7.50. Lesson 03. I01 still pending.
