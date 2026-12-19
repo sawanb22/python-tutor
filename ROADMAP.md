@@ -32,6 +32,8 @@ After 01 practice a short introduction. After 05 add SQL. After 08 add a Python 
 
 ## Coding depth · work in order of interview relevance
 
+Weave data structures and algorithms (DSA) into Python practice as skills develop. Trace a single scan in 01, try two pointers (D02) after lists, hash lookups (D01) after dictionaries and binary search (D06) after sorting. Introduce linked nodes (D07) after classes. Adjust timing to confidence and interview urgency.
+
 - [ ] D01 Big O and hash lookups — compare two-sum solutions
 - [ ] D02 Two pointers — sorted pair sum
 - [ ] D03 Sliding window — longest unique substring
