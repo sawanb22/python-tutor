@@ -10,3 +10,4 @@ Session 01 | Planning | Original 18 coding lessons expanded to include Infosys c
 2026-12-19 | 1.30 | Explained direct Boolean return in is_even. Same five tests passed. Next count_positive.
 2026-12-19 | 1.31 | Lesson 01 passed. Correct loop, positive check and return placement. Confirmed zero initialization after prompt. Five count_positive tests passed. Next linear scan question and string indexing.
 2026-12-19 | 02 | Recognized O(n) scan. Practiced slicing and string methods with feedback on bounds and whitespace. Explained split, join, lower and reverse comparison verbally. Six palindrome cases and all 16 tests passed. Prioritize common interview tasks for speed. Next 03 bill formatting.
+2026-12-20 | 03 | Guided bill split. Reviewed conversion, division and formatting. Proposed inline calculation and zero guard after correction. Six bill tests and all 22 tests passed. Skip rare modulo cases for interview speed. Next list mutation.

@@ -6,7 +6,7 @@ This is a study plan based on the learner's goals. Confirm the current exam syll
 
 - [x] 01 Functions, loops and conditions — count positives
 - [x] 02 Strings, indexing and slicing — normalize a palindrome
-- [ ] 03 Numbers, division, conversion and input/output — format a bill
+- [x] 03 Numbers, division, conversion and input/output — format a bill
 - [ ] 04 Lists, tuples, mutation and copying — move zeros
 - [ ] 05 Dictionaries and sets — count words and find duplicates
 - [ ] 06 Sorting, comprehensions and unpacking — rank tied scores
